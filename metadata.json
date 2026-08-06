@@ -1,0 +1,6 @@
+{
+  "name": "AI Reel Transcriber",
+  "description": "Verbatim speech-to-text transcriber for Instagram Reels with Hindi, Hinglish, English support, timestamps, speed analytics, and multi-format exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
